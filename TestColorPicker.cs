@@ -3,7 +3,7 @@ using ManagedServices;
 using CSharpUtilities;
 using System.Drawing;
 
-namespace Max.Adn.Samples
+namespace Max.Adn
 {
     public class TestColorPicker
     {
