@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Configurations>Max2026;Max2027</Configurations>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Max2026'">
+    <MaxPath>$(ADSK_3DSMAX_x64_2026)</MaxPath>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <DefineConstants>$(DefineConstants);MAX2026</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Max2027'">
+    <MaxPath>$(ADSK_3DSMAX_x64_2027)</MaxPath>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <DefineConstants>$(DefineConstants);MAX2027</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Autodesk.Max">
+      <HintPath>$(MaxPath)\Autodesk.Max.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CSharpUtilities">
+      <HintPath>$(MaxPath)\CSharpUtilities.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="ManagedServices">
+      <HintPath>$(MaxPath)\ManagedServices.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
